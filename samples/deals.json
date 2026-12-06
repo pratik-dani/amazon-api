@@ -1,0 +1,114 @@
+{
+  "params": {
+    "domain": "US",
+    "start_index": "0"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "domain": "US",
+      "start_index": 0,
+      "lightning": false,
+      "deals": [
+        {
+          "asin": "B0GVWFFXQW",
+          "title": "Levi's Women's 318 Shaping Wide-Leg Jeans | (Also Available in Plus)",
+          "url": "https://www.amazon.com/Levis-Shaping-Wide-Leg-Available-Sassafras/dp/B0GVWFFXQW",
+          "image": "https://m.media-amazon.com/images/I/51Jz6zvpLLL.jpg",
+          "price": {
+            "amount": 44.97,
+            "currency": "USD"
+          },
+          "list_price": {
+            "amount": 74.95,
+            "currency": "USD"
+          },
+          "discount_label": "40% off",
+          "discount_percent": 40,
+          "badge": "Limited time deal",
+          "deal_type": "BEST_DEAL",
+          "is_lightning_deal": false,
+          "deal_state": "AVAILABLE",
+          "deal_id": "aa152168",
+          "rating": 4.3,
+          "ratings_count": 16,
+          "department_ids": [
+            "1040660",
+            "7141123011",
+            "7141124011"
+          ],
+          "brand": "Levi's"
+        },
+        {
+          "asin": "B0FHJ7TKZM",
+          "title": "Ring Battery Doorbell 2K (newest model), Speckled Gray",
+          "url": "https://www.amazon.com/Ring-Battery-Doorbell-newest-Built/dp/B0FHJ7TKZM",
+          "image": "https://m.media-amazon.com/images/I/616Leg1GwuL.jpg",
+          "price": {
+            "amount": 39.99,
+            "currency": "USD"
+          },
+          "list_price": {
+            "amount": 99.99,
+            "currency": "USD"
+          },
+          "discount_label": "60% off",
+          "discount_percent": 60,
+          "badge": "Early Black Friday Deal",
+          "deal_type": "BEST_DEAL",
+          "is_lightning_deal": false,
+          "deal_state": "AVAILABLE",
+          "deal_id": "d0d0a6d6",
+          "rating": 4.3,
+          "ratings_count": 8899,
+          "department_ids": [
+            "16333372011",
+            "172282",
+            "493964"
+          ],
+          "brand": "Ring"
+        },
+        {
+          "asin": "B0CHDS1DMC",
+          "title": "Bambu Lab P1S Combo, P1S 3D Printer and AMS, Multi-Color 3D Printing | MakerWorld Model Library, Multi-Color 3D Printing,High Speed & Precision CoreXY 3D Printer,Auto Bed Leveling, Ready-to-Use",
+          "url": "https://www.amazon.com/P1S-Combo-Materials-Printing-Precision/dp/B0CHDS1DMC",
+          "image": "https://m.media-amazon.com/images/I/715qq4z9yCL.jpg",
+          "price": {
+            "amount": 479,
+            "currency": "USD"
+          },
+          "list_price": {
+            "amount": 549,
+            "currency": "USD"
+          },
+          "discount_label": "13% off",
+          "discount_percent": 13,
+          "badge": "Limited time deal",
+          "deal_type": "BEST_DEAL",
+          "is_lightning_deal": false,
+          "deal_state": "AVAILABLE",
+          "deal_id": "23721016",
+          "rating": 4.3,
+          "ratings_count": 1006,
+          "department_ids": [
+            "16310091",
+            "16310161"
+          ],
+          "brand": "Bambu Lab"
+        }
+      ],
+      "deals_count": 30,
+      "next_index": 30,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/deals"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 4491,
+      "timestamp": "2026-11-13T11:05:31.575146Z"
+    }
+  }
+}

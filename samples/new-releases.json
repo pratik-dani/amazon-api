@@ -1,0 +1,71 @@
+{
+  "params": {
+    "category": "electronics",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "kind": "new-releases",
+      "category": "electronics",
+      "domain": "US",
+      "page": 1,
+      "title": "Amazon.com New Releases: The best-selling new & future releases in Electronics",
+      "items": [
+        {
+          "rank": 1,
+          "asin": "B0HJB69GJL",
+          "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation | Bluetooth Headphones, Personalized Spatial Audio, Live Translation, USB-C Charging Case, H2 Chip",
+          "price": {
+            "amount": 129,
+            "currency": "USD",
+            "display": "$129.00"
+          },
+          "rating": 4.4,
+          "ratings_count": 617,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/618C8GA55KL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.com/dp/B0HJB69GJL"
+        },
+        {
+          "rank": 2,
+          "asin": "B0GVTPKJVT",
+          "title": "Amazon Fire HD 10 tablet, built for relaxation, 10.1\" vibrant Full HD screen, octa-core processor, 4 GB RAM, 32 GB, Black",
+          "price": {
+            "amount": 72.99,
+            "currency": "USD",
+            "display": "$72.99"
+          },
+          "rating": 4.5,
+          "ratings_count": 45444,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/71ZvPIpKktL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.com/dp/B0GVTPKJVT"
+        },
+        {
+          "rank": 3,
+          "asin": "B0G4XRP464",
+          "title": "Amazon Fire TV Stick 4K (newest model), simple 4K streaming, new Fire TV Remote, all your apps in one place, free & live TV, find shows faster with Alexa+",
+          "price": {
+            "amount": 59.99,
+            "currency": "USD",
+            "display": "$59.99"
+          },
+          "rating": 3.3,
+          "ratings_count": 787,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/61blUHa9vvL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.com/dp/B0G4XRP464"
+        }
+      ],
+      "items_count": 50,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/gp/new-releases/electronics"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 4887,
+      "timestamp": "2026-11-13T11:05:35.216506Z"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "params": {
+    "asin": "B0BTYCRJSS",
+    "domain": "DE"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "asin": "B0BTYCRJSS",
+      "domain": "DE",
+      "average_rating": 4.3,
+      "total_ratings": 119170,
+      "histogram": {
+        "1": 8,
+        "2": 4,
+        "3": 6,
+        "4": 14,
+        "5": 68
+      },
+      "local_country": "Germany",
+      "media_only": true,
+      "featured_reviews_count": 13,
+      "reviews": [
+        {
+          "id": "RTZWI3R4CTJP0",
+          "url": "https://www.amazon.de/gp/customer-reviews/RTZWI3R4CTJP0",
+          "title": "⭐⭐⭐⭐⭐ Begeistert schon beim ersten Anhören – toller Klang und starke Qualität!",
+          "body": "Der Klang hat mich wirklich positiv überrascht und die Qualität macht insgesamt einen sehr guten Eindruck. Für mich stimmt hier einfach das Gesamtpaket.Besonders gut gefällt mir der kräftige Bass. Die Musik klingt angenehm und hat ordentlic…",
+          "rating": 5,
+          "date": "2026-10-29",
+          "date_text": "Reviewed in Germany on 29 October 2026",
+          "country": "Germany",
+          "group": "local",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "variant": "Style Name: P20iColour Name: black",
+          "images": [
+            "https://m.media-amazon.com/images/I/71mQ4zQvHzL.jpg"
+          ],
+          "author": {
+            "name": "Osan",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AH356R6LZDAT2G55EKTHHGMVRX5Q"
+          }
+        },
+        {
+          "id": "RET1JEKOFSRZL",
+          "url": "https://www.amazon.de/gp/customer-reviews/RET1JEKOFSRZL",
+          "title": "Starker Klang und guter Sitz im Alltag",
+          "body": "Die soundcore P20i überzeugen mit einem kräftigen Klang und einem satten Bass. Besonders gut gefällt mir, dass sich der Sound über den anpassbaren Equalizer individuell einstellen lässt. Die Kopfhörer sind kompakt, sitzen angenehm im Ohr un…",
+          "rating": 5,
+          "date": "2026-10-19",
+          "date_text": "Reviewed in Germany on 19 October 2026",
+          "country": "Germany",
+          "group": "local",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "variant": "Style Name: P20iColour Name: black",
+          "images": [
+            "https://m.media-amazon.com/images/I/71vffHs688L.jpg",
+            "https://m.media-amazon.com/images/I/61eNsdD2rXL.jpg"
+          ],
+          "author": {
+            "name": "U.B.",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AHWXFXPSYSDUX7OR7XGSL6XLKSMQ"
+          }
+        },
+        {
+          "id": "R1RG1WM8G236L8",
+          "url": "https://www.amazon.de/gp/customer-reviews/R1RG1WM8G236L8",
+          "title": "Étonnants pour le prix",
+          "body": "J'ai acheté ces écouteurs Soundcore P20i récemment et je suis globalement très satisfait.C'est une excellente surprise pour cette gamme de prix.La forme est parfaite pour mes oreilles. Ils se logent bien, ne bougent pas même quand je marche…",
+          "rating": 4,
+          "date": "2026-03-21",
+          "date_text": "Reviewed in France on 21 March 2026",
+          "country": "France",
+          "group": "other_countries",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "variant": "Style Name: P20iColour Name: black",
+          "images": [
+            "https://m.media-amazon.com/images/I/81ul7kC9MSL.jpg"
+          ],
+          "author": {
+            "name": "Teddy",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AHSFIVA3X5TMA7WII5T25Y5GLYDQ"
+          }
+        }
+      ],
+      "reviews_count": 3,
+      "source_url": "https://www.amazon.de/dp/B0BTYCRJSS"
+    },
+    "meta": {
+      "domain": "DE",
+      "currency": "EUR",
+      "language": "de_DE",
+      "cached": false,
+      "response_time_ms": 3935,
+      "timestamp": "2026-11-13T11:05:33.303609Z"
+    }
+  }
+}

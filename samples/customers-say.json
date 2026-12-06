@@ -1,0 +1,23 @@
+{
+  "params": {
+    "asin": "B08BRCT4JH",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "asin": "B08BRCT4JH",
+      "domain": "US",
+      "summary": "Customers find the laptop stand to be of excellent quality, sturdy, and easy to assemble without instructions. They appreciate its value for money, with one customer noting it's a steal in the budget laptop stand category, and they like how…",
+      "source_url": "https://www.amazon.com/dp/B08BRCT4JH"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 2717,
+      "timestamp": "2026-11-13T11:05:27.978992Z"
+    }
+  }
+}

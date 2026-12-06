@@ -1,0 +1,56 @@
+{
+  "params": {
+    "sellerId": "A2UM0X40UXSI2V",
+    "seller_id": "A2UM0X40UXSI2V",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "A2UM0X40UXSI2V",
+      "domain": "US",
+      "page": 1,
+      "period": "365d",
+      "reviews": [
+        {
+          "rater": "Amazon Customer",
+          "rating": 5,
+          "text": ".",
+          "date": "November 13, 2026",
+          "date_iso": "2026-11-13",
+          "fulfilled_by_amazon": false,
+          "has_seller_response": false
+        },
+        {
+          "rater": "ERIKA MEJIA",
+          "rating": 1,
+          "text": "Received a pink one instead of purple doesn’t hold charge dies quick",
+          "date": "November 12, 2026",
+          "date_iso": "2026-11-12",
+          "fulfilled_by_amazon": false,
+          "has_seller_response": false
+        },
+        {
+          "rater": "Alejandro Hernandez",
+          "rating": 5,
+          "text": "No he podido probarse pero se q es lo q pedía",
+          "date": "November 11, 2026",
+          "date_iso": "2026-11-11",
+          "fulfilled_by_amazon": false,
+          "has_seller_response": false
+        }
+      ],
+      "reviews_count": 5,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/sp?seller=A2UM0X40UXSI2V&marketplaceID=ATVPDKIKX0DER"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 3661,
+      "timestamp": "2026-11-13T11:05:39.140638Z"
+    }
+  }
+}

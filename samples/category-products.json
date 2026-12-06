@@ -1,0 +1,82 @@
+{
+  "params": {
+    "domain": "US",
+    "node": "281407"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "node": "281407",
+      "domain": "US",
+      "page": 1,
+      "sort": "relevanceblender",
+      "products": [
+        {
+          "asin": "B0DCH8VDXF",
+          "title": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
+          "url": "/dp/B0DCH8VDXF",
+          "price": {
+            "amount": 19,
+            "currency": "USD",
+            "formatted": "$19.00"
+          },
+          "rating": 4.5,
+          "reviews_count": 20173,
+          "image": "https://m.media-amazon.com/images/I/513OSdW4elL._AC_UL320_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        },
+        {
+          "asin": "B0FQFB8FMG",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+          "url": "/dp/B0FQFB8FMG",
+          "price": {
+            "amount": 199,
+            "currency": "USD",
+            "formatted": "$199.00"
+          },
+          "rating": 4.4,
+          "reviews_count": 17847,
+          "image": "https://m.media-amazon.com/images/I/61solmQSSlL._AC_UL320_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        },
+        {
+          "asin": "B0GJTFXNRX",
+          "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
+          "url": "/dp/B0GJTFXNRX",
+          "price": {
+            "amount": 23,
+            "currency": "USD",
+            "formatted": "$23.00"
+          },
+          "rating": 4.6,
+          "reviews_count": 13242,
+          "image": "https://m.media-amazon.com/images/I/61Qd9Z9caRL._AC_UL320_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        }
+      ],
+      "products_count": 24,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/s?rh=n%3A281407&page=1&s=relevanceblender"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 6430,
+      "timestamp": "2026-11-13T11:05:31.204086Z"
+    }
+  }
+}

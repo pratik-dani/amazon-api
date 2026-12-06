@@ -1,0 +1,51 @@
+{
+  "params": {
+    "handle": "alix_earle",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "handle": "alix_earle",
+      "title": "Alix Earle's Amazon Page",
+      "posts": [
+        {
+          "id": "amzn1.ideas.13W77QC3SPRT5",
+          "list_id": "13W77QC3SPRT5",
+          "title": "Bar Essentials",
+          "item_count": 50,
+          "image": "https://m.media-amazon.com/images/I/71FPz5KlO-S._AC_._US550_SCLZZZZZZZ_.jpg",
+          "url": "https://www.amazon.com/shop/alix_earle/list/13W77QC3SPRT5"
+        },
+        {
+          "id": "amzn1.ideas.39Q2ICFVPK8JY",
+          "list_id": "39Q2ICFVPK8JY",
+          "title": "Bedroom Essentials",
+          "item_count": 37,
+          "image": "https://m.media-amazon.com/images/I/71FlJVjhf0L._AC_._US550_SCLZZZZZZZ_.jpg",
+          "url": "https://www.amazon.com/shop/alix_earle/list/39Q2ICFVPK8JY"
+        },
+        {
+          "id": "amzn1.ideas.3B7A4G4UUS871",
+          "list_id": "3B7A4G4UUS871",
+          "title": "Kitchen Essentials",
+          "item_count": 59,
+          "image": "https://m.media-amazon.com/images/I/71fx04bg6lL._AC_._US550_SCLZZZZZZZ_.jpg",
+          "url": "https://www.amazon.com/shop/alix_earle/list/3B7A4G4UUS871"
+        }
+      ],
+      "domain": "US",
+      "posts_count": 19,
+      "has_more": false,
+      "source_url": "https://www.amazon.com/shop/alix_earle"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 4678,
+      "timestamp": "2026-11-13T11:05:32.918035Z"
+    }
+  }
+}

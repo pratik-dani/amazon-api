@@ -1,0 +1,39 @@
+{
+  "params": {
+    "domain": "US",
+    "prefix": "echo d"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "prefix": "echo d",
+      "domain": "US",
+      "suggestions": [
+        {
+          "value": "echo dot",
+          "type": "keyword",
+          "strategy": "organic"
+        },
+        {
+          "value": "alexa echo dot",
+          "type": "keyword",
+          "strategy": "organic"
+        },
+        {
+          "value": "amazon echo dot",
+          "type": "keyword",
+          "strategy": "organic"
+        }
+      ],
+      "suggestions_count": 10
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 659,
+      "timestamp": "2026-11-13T11:05:24.524162Z"
+    }
+  }
+}

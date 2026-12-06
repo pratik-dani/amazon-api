@@ -1,0 +1,45 @@
+{
+  "params": {
+    "domain": "US",
+    "category": "electronics"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "current": "Electronics",
+      "parents": [
+        {
+          "name": "Any Department"
+        }
+      ],
+      "children": [
+        {
+          "name": "Accessories & Supplies",
+          "node": "281407",
+          "category": "electronics/281407"
+        },
+        {
+          "name": "Camera & Photo",
+          "node": "502394",
+          "category": "electronics/502394"
+        },
+        {
+          "name": "Car Electronics",
+          "node": "1077068",
+          "category": "electronics/1077068"
+        }
+      ],
+      "category": "electronics",
+      "domain": "US",
+      "source_url": "https://www.amazon.com/gp/bestsellers/electronics"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 5712,
+      "timestamp": "2026-11-13T11:05:30.104717Z"
+    }
+  }
+}

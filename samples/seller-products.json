@@ -1,0 +1,79 @@
+{
+  "params": {
+    "sellerId": "A2UM0X40UXSI2V",
+    "seller_id": "A2UM0X40UXSI2V",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "A2UM0X40UXSI2V",
+      "domain": "US",
+      "page": 1,
+      "products": [
+        {
+          "asin": "B08BRCT4JH",
+          "title": "BESIGN LS03 Aluminum Laptop Stand, Ergonomic Detachable Computer Stand, Notebook Riser, Laptop Mount Compatible with Air, Pro, Dell, HP, Lenovo More 10-15.6\" Laptops, Silver",
+          "url": "/dp/B08BRCT4JH",
+          "price": {
+            "amount": 15.29,
+            "currency": "USD",
+            "formatted": "$15.29"
+          },
+          "rating": 4.8,
+          "reviews_count": 24526,
+          "image": "https://m.media-amazon.com/images/I/71G8rdQin3L._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        },
+        {
+          "asin": "B06XQYN77L",
+          "title": "BESIGN Ground Loop Noise Isolator for Car Audio and Home Stereo System",
+          "url": "/dp/B06XQYN77L",
+          "price": {
+            "amount": 9.99,
+            "currency": "USD",
+            "formatted": "$9.99"
+          },
+          "rating": 4.4,
+          "reviews_count": 9377,
+          "image": "https://m.media-amazon.com/images/I/51JF7kNDiXL._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        },
+        {
+          "asin": "B08BKVGY3S",
+          "title": "BESIGN LS10 Laptop Stand for Desk, Ergonomic Adjustable Notebook Tablet Stand, Foldable Laptop Riser, Portable Desktop Book Stands, Computer Holder Compatible with 10-14\" Laptops, Black",
+          "url": "/dp/B08BKVGY3S",
+          "price": {
+            "amount": 13.99,
+            "currency": "USD",
+            "formatted": "$13.99"
+          },
+          "rating": 4.6,
+          "reviews_count": 6431,
+          "image": "https://m.media-amazon.com/images/I/71Ul52PtAYL._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false
+        }
+      ],
+      "products_count": 16,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/s?me=A2UM0X40UXSI2V&marketplaceID=ATVPDKIKX0DER&page=1"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 7329,
+      "timestamp": "2026-11-13T11:05:41.141943Z"
+    }
+  }
+}

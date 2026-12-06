@@ -1,0 +1,85 @@
+{
+  "params": {
+    "query": "laptop stand"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "laptop stand",
+      "domain": "US",
+      "page": 1,
+      "results": [
+        {
+          "asin": "B08BRCT4JH",
+          "title": "BESIGN LS03 Aluminum Laptop Stand, Ergonomic Detachable Computer Stand, Notebook Riser, Laptop Mount Compatible with Air, Pro, Dell, HP, Lenovo More 10-15.6\" Laptops, Silver",
+          "url": "/dp/B08BRCT4JH",
+          "price": {
+            "amount": 15.29,
+            "currency": "USD",
+            "formatted": "$15.29"
+          },
+          "rating": 4.8,
+          "reviews_count": 24525,
+          "image": "https://m.media-amazon.com/images/I/71G8rdQin3L._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Overall Pick"
+          ]
+        },
+        {
+          "asin": "B0C7BKZ883",
+          "title": "Adjustable Laptop Stand for Desk, Metal Laptop Riser Holder",
+          "url": "/dp/B0C7BKZ883",
+          "price": {
+            "amount": 15.29,
+            "currency": "USD",
+            "formatted": "$15.29"
+          },
+          "rating": 4.5,
+          "reviews_count": 4568,
+          "image": "https://m.media-amazon.com/images/I/71Api8I7QML._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "Best Seller"
+          ]
+        },
+        {
+          "asin": "B0HKJVYCT6",
+          "title": "Clear Acrylic Laptop Stand for Desk, Laptop Stand with Wrist Rest",
+          "url": "/dp/B0HKJVYCT6",
+          "price": {
+            "amount": 18.99,
+            "currency": "USD",
+            "formatted": "$18.99"
+          },
+          "image": "https://m.media-amazon.com/images/I/711L7cYWwLL._AC_UY218_.jpg",
+          "is_prime": false,
+          "is_sponsored": false,
+          "badges": [
+            "You pay $17.09"
+          ]
+        }
+      ],
+      "results_count": 16,
+      "pagination": {
+        "current_page": 1,
+        "total_pages": 20,
+        "has_next": true,
+        "has_previous": false
+      }
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "",
+      "cached": true,
+      "response_time_ms": 1,
+      "timestamp": "2026-11-12T12:58:37.013165Z",
+      "request_id": "req_d22c1513316c47979552e07b27c0d80a",
+      "credits_charged": 1,
+      "credits_remaining": 1992
+    }
+  }
+}

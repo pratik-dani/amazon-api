@@ -1,0 +1,89 @@
+{
+  "params": {
+    "asin": "B08BRCT4JH",
+    "domain": "DE"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "asin": "B08BRCT4JH",
+      "domain": "DE",
+      "average_rating": 4.8,
+      "total_ratings": 22233,
+      "histogram": {
+        "1": 1,
+        "2": 0,
+        "3": 3,
+        "4": 12,
+        "5": 84
+      },
+      "local_country": "Germany",
+      "media_only": false,
+      "featured_reviews_count": 13,
+      "reviews": [
+        {
+          "id": "RPCNEP9ZWG6D9",
+          "url": "https://www.amazon.de/gp/customer-reviews/RPCNEP9ZWG6D9",
+          "title": "Mega",
+          "body": "Direkt viel bequemer für den Nacken, wenn man mit dem Laptop im Büro arbeitet. Vor allem, wenn man den Laptop nur als „Bildschirm & Rechner“ in einem mit einer externen Tastatur nutzt! Lieferung war schnell, Qualität würde ich als top bezei…",
+          "rating": 5,
+          "date": "2022-05-13",
+          "date_text": "Reviewed in Germany on 13 May 2022",
+          "country": "Germany",
+          "group": "local",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "variant": "Colour Name: silver",
+          "author": {
+            "name": "Ana",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AGKPIGXTREBPYQVIDCZMX4AZLX2Q"
+          }
+        },
+        {
+          "id": "R35W5W1TLM13XX",
+          "url": "https://www.amazon.de/gp/customer-reviews/R35W5W1TLM13XX",
+          "title": "Einfach und gut",
+          "body": "Wer den Laptop Ständer nicht neigen muss, hat hier ein super Produkt gefunden. Stabil und sieht gut aus, was will man mehr?",
+          "rating": 5,
+          "date": "2022-11-04",
+          "date_text": "Reviewed in Germany on 4 November 2022",
+          "country": "Germany",
+          "group": "local",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "author": {
+            "name": "Felix",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AESP64RB5KCMEVUBS45G67ETN57Q"
+          }
+        },
+        {
+          "id": "R35OA6JI2ZM7EY",
+          "url": "https://www.amazon.de/gp/customer-reviews/R35OA6JI2ZM7EY",
+          "title": "Gutes Teil",
+          "body": "Der Ständer steht auf dem Schreibtisch meines Sohnes,er ist damit sehr zufrieden,er ist stabil u von guter Qualität",
+          "rating": 5,
+          "date": "2022-10-09",
+          "date_text": "Reviewed in Germany on 9 October 2022",
+          "country": "Germany",
+          "group": "local",
+          "verified_purchase": true,
+          "helpful_votes": 0,
+          "author": {
+            "name": "Netti",
+            "profile_url": "https://www.amazon.de/gp/profile/amzn1.account.AFXCM4YZGQVCWWY6UDFAQDSZS2EA"
+          }
+        }
+      ],
+      "reviews_count": 13,
+      "source_url": "https://www.amazon.de/dp/B08BRCT4JH"
+    },
+    "meta": {
+      "domain": "DE",
+      "currency": "EUR",
+      "language": "de_DE",
+      "cached": false,
+      "response_time_ms": 2754,
+      "timestamp": "2026-11-13T11:05:30.079830Z"
+    }
+  }
+}

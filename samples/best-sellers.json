@@ -1,0 +1,71 @@
+{
+  "params": {
+    "category": "electronics",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "kind": "best-sellers",
+      "category": "electronics",
+      "domain": "US",
+      "page": 1,
+      "title": "Amazon Best Sellers: Best Electronics",
+      "items": [
+        {
+          "rank": 1,
+          "asin": "B08JHCVHTY",
+          "title": "blink plus plan with monthly auto-renewal",
+          "price": {
+            "amount": 11.99,
+            "currency": "USD",
+            "display": "$11.99"
+          },
+          "rating": 4.4,
+          "ratings_count": 281976,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+          "url": "https://www.amazon.com/dp/B08JHCVHTY"
+        },
+        {
+          "rank": 2,
+          "asin": "B0DCH8VDXF",
+          "title": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
+          "price": {
+            "amount": 19,
+            "currency": "USD",
+            "display": "$19.00"
+          },
+          "rating": 4.5,
+          "ratings_count": 20173,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.com/dp/B0DCH8VDXF"
+        },
+        {
+          "rank": 3,
+          "asin": "B0GJTFXNRX",
+          "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
+          "price": {
+            "amount": 23,
+            "currency": "USD",
+            "display": "$23.00"
+          },
+          "rating": 4.6,
+          "ratings_count": 13242,
+          "image": "https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL300_SR300,200_.jpg",
+          "url": "https://www.amazon.com/dp/B0GJTFXNRX"
+        }
+      ],
+      "items_count": 50,
+      "has_next_page": true,
+      "source_url": "https://www.amazon.com/gp/bestsellers/electronics"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 5076,
+      "timestamp": "2026-11-13T11:05:29.094628Z"
+    }
+  }
+}

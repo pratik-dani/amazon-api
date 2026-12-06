@@ -1,0 +1,49 @@
+{
+  "params": {
+    "asin": "B08BRCT4JH",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "asin": "B08BRCT4JH",
+      "domain": "US",
+      "page": 1,
+      "title": "BESIGN LS03 Aluminum Laptop Stand, Ergonomic Detachable Computer Stand, Notebook Riser, Laptop Mount Compatible with Air, Pro, Dell, HP, Lenovo More 10-15.6\" Laptops, Silver",
+      "rating": 4.8,
+      "ratings_count": 24526,
+      "total_offers": 0,
+      "buy_box": {
+        "price": {
+          "amount": 15.29,
+          "currency": "USD",
+          "display": "$15.29"
+        },
+        "condition": "New",
+        "ships_from": "Amazon.com",
+        "sold_by": "BESIGN",
+        "seller_id": "A2UM0X40UXSI2V",
+        "seller_rating": 5,
+        "seller_ratings_count": 10181,
+        "seller_positive_percent": 100,
+        "delivery": "FREE delivery Wednesday, November 18 on orders shipped by Amazon over $35 Or Prime members get FREE Same-Day delivery Today 7 PM - 11 PM. Order within 8 hrs 19 mins. Join Prime",
+        "shipping_cost": "FREE",
+        "delivery_dates": "Wednesday, November 18",
+        "is_prime": false,
+        "fulfilled_by_amazon": true,
+        "is_buy_box": true
+      },
+      "offers_count": 0,
+      "has_next_page": false,
+      "source_url": "https://www.amazon.com/dp/B08BRCT4JH"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 3212,
+      "timestamp": "2026-11-13T11:05:33.558879Z"
+    }
+  }
+}

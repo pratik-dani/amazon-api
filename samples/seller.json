@@ -1,0 +1,136 @@
+{
+  "params": {
+    "sellerId": "A2UM0X40UXSI2V",
+    "seller_id": "A2UM0X40UXSI2V",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "seller_id": "A2UM0X40UXSI2V",
+      "name": "BESIGN",
+      "business": {
+        "business_name": "Shenzhen JianYi KeJi Youxian Gongsi",
+        "address": [
+          "清水河街道金湖路金湖花园B区B1栋1单元401",
+          "深圳市",
+          "罗湖区"
+        ]
+      },
+      "ratings": {
+        "30d": {
+          "total": 23,
+          "stars": {
+            "1": {
+              "count": 0,
+              "percent": 0
+            },
+            "2": {
+              "count": 0,
+              "percent": 0
+            },
+            "3": {
+              "count": 0,
+              "percent": 0
+            },
+            "4": {
+              "count": 2,
+              "percent": 9
+            },
+            "5": {
+              "count": 21,
+              "percent": 91
+            }
+          }
+        },
+        "90d": {
+          "total": 65,
+          "stars": {
+            "1": {
+              "count": 0,
+              "percent": 0
+            },
+            "2": {
+              "count": 0,
+              "percent": 0
+            },
+            "3": {
+              "count": 0,
+              "percent": 0
+            },
+            "4": {
+              "count": 5,
+              "percent": 8
+            },
+            "5": {
+              "count": 60,
+              "percent": 92
+            }
+          }
+        },
+        "365d": {
+          "total": 338,
+          "stars": {
+            "1": {
+              "count": 0,
+              "percent": 0
+            },
+            "2": {
+              "count": 0,
+              "percent": 0
+            },
+            "3": {
+              "count": 0,
+              "percent": 0
+            },
+            "4": {
+              "count": 19,
+              "percent": 6
+            },
+            "5": {
+              "count": 319,
+              "percent": 94
+            }
+          }
+        },
+        "lifetime": {
+          "total": 10181,
+          "stars": {
+            "1": {
+              "count": 19,
+              "percent": 0
+            },
+            "2": {
+              "count": 8,
+              "percent": 0
+            },
+            "3": {
+              "count": 9,
+              "percent": 0
+            },
+            "4": {
+              "count": 904,
+              "percent": 9
+            },
+            "5": {
+              "count": 9241,
+              "percent": 91
+            }
+          }
+        }
+      },
+      "average_rating": 4.9,
+      "positive_percent": 100,
+      "domain": "US",
+      "source_url": "https://www.amazon.com/sp?seller=A2UM0X40UXSI2V&marketplaceID=ATVPDKIKX0DER"
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 3450,
+      "timestamp": "2026-11-13T11:05:37.008106Z"
+    }
+  }
+}

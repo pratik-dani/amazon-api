@@ -1,0 +1,79 @@
+{
+  "params": {
+    "asin": "B08BRCT4JH",
+    "domain": "US"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "asin": "B08BRCT4JH",
+      "domain": "US",
+      "product": {
+        "asin": "B08BRCT4JH",
+        "title": "BESIGN LS03 Aluminum Laptop Stand, Ergonomic Detachable Computer Stand, Notebook Riser, Laptop Mount Compatible with Air, Pro, Dell, HP, Lenovo More 10-15.6\" Laptops, Silver",
+        "brand": "BESIGN",
+        "price": {
+          "amount": 15.29,
+          "currency": "USD",
+          "formatted": "$15.29"
+        },
+        "rating": {
+          "score": 4.8,
+          "count": 24526
+        },
+        "features": [
+          "Broad Compatibility: Besign LS03 Laptop Mount is compatible with all laptops from 10''-15.6'', such as Air 13, Pro 13 / 15 / 2018 / 2017 / 2016, Lenovo ThinkPad, Dell, HP, ASUS, Chromebook, and other notebooks.",
+          "Ergonomic Design: This LS03 Laptop Stand could elevate your laptop by 6’’ to a perfect viewing level, help you improve your posture and reduce neck and shoulder pain. This laptop stand is super easy to detach and assemble.",
+          "Stable And Protective: This laptop stand is made of premium Aluminum alloy, it is sturdy, support up to 8.8 lbs(4kg), no worry any wobble at all; the rubber on the holder hands sticks tightly, ensure your laptop stable on the stand and prev…"
+        ],
+        "images": [
+          "https://m.media-amazon.com/images/I/71G8rdQin3L._AC_SL1500_.jpg",
+          "https://m.media-amazon.com/images/I/81dPKo1DPdL._AC_SL1500_.jpg",
+          "https://m.media-amazon.com/images/I/71pTnwyCmML._AC_SL1500_.jpg"
+        ],
+        "specifications": {
+          "Form Factor": "Tower",
+          "Compatible Devices": "MacBook 12 / 13, MacBook Air 13, MacBook Pro 13 / 15 / 2018 / 2017 / 2016, Lenovo ThinkPad, Dell, HP, ASUS, Chromebook, and other 10-15.6\" Laptops",
+          "Compatible Phone Models": "all",
+          "Mounting Type": "Tabletop",
+          "Other Special Features of the Product": "Ergonomic",
+          "Antenna Location": "Desk",
+          "Fastening Type": "Bracket",
+          "Color": "B-Silver",
+          "Style Name": "Detachable",
+          "Item Dimensions": "10.24 x 9.45 x 5.71 inches",
+          "Unit Count": "1 Count",
+          "Item Weight": "700 g",
+          "Enclosure Material": "Aluminum",
+          "Brand": "BESIGN",
+          "Model Name": "LS03-Silver",
+          "Model Number": "LS03-Silver",
+          "Number of Items": "1",
+          "UPC": "739750148877",
+          "Number of Packs": "1",
+          "Included Components": "laptop stand",
+          "Manufacturer": "BESIGN",
+          "Mfr Part Number": "LS03",
+          "Warranty Description": "12 months",
+          "Best Sellers Rank": "#1 in Laptop Stands",
+          "ASIN": "B08BRCT4JH"
+        },
+        "categories": [
+          "Electronics",
+          "Computers & Accessories",
+          "Laptop Accessories"
+        ],
+        "availability": "In Stock",
+        "is_prime": true
+      }
+    },
+    "meta": {
+      "domain": "US",
+      "currency": "USD",
+      "language": "en_US",
+      "cached": false,
+      "response_time_ms": 6379,
+      "timestamp": "2026-11-13T11:05:37.858038Z"
+    }
+  }
+}
